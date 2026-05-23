@@ -1,0 +1,6 @@
+google-chrome
+grimblast-git
+papirus-folders-git
+wlogout
+yay
+yay-debug
